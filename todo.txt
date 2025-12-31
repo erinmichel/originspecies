@@ -1,1 +1,2 @@
 Date, read essay from Wallace
+date, send first draft
